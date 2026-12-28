@@ -566,6 +566,12 @@ Nepodanie informácie o dovoze alebo o dodávke je správnym deliktom podľa § 
 
 Príklad: Veľkoobchod prijme v pondelok ráno kamión jabĺk z Poľska. Informáciu o dodávke musí podať najneskôr v utorok ráno; ak by išlo o dovoz banánov z tretej krajiny, informácia by musela byť podaná najmenej jeden pracovný deň vopred.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sfk/67/2022](https://obcan.justice.sk/content/public/item/a0804e0e-1903-435f-8f82-22a65104ce43) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-67-2022.md)
+  > „Kasačný súd v tejto súvislosti uvádza, že daňové konanie nenahrádza iné konania, ktoré podliehajú inému právnemu režimu. Z uvedeného vyplýva, že daňový subjekt nemôže byť sankcionovaný za nesplnenie si povinnosti jeho deklarovaného dodávateľa, ktorý bol povinný postupovať v zmysle príslušných predpisov … a uvedené nemôže mať priamy dopad na nepriznanie práva na odpočítanie DPH.“
+  *Poznámka:* Ide o povinnosť dodávateľa hlásiť regionálnej veterinárnej a potravinovej správe dodávky produktov živočíšneho pôvodu z iného členského štátu podľa § 7b.
+
 ### § 8 — Balenie potravín
 
 **Znenie predpisu:**

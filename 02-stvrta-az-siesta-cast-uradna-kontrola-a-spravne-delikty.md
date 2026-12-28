@@ -196,6 +196,17 @@ Informácie a transparentnosť (ods. 14 až 17). Štátna veterinárna a potravi
 
 Príklad: Kontrolór nájde v sklade predajne trus hlodavcov. Na mieste ústne nariadi pozastavenie prevádzky skladu a vyhotoví záznam. Prevádzkovateľ podá do troch pracovných dní elektronickú námietku; prevádzka však zostáva pozastavená, kým vedúci zamestnanec o námietke nerozhodne alebo kým sa nedostatok neodstráni.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Asan/32/2018](https://obcan.justice.sk/content/public/item/9239838c-e097-4b40-af60-c4449eaee787) — 30. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-32-2018.md)
+  > „V žiadnom právnom predpise nie je určená povinnosť, aby úradné kontroly potravín boli vykonávané za účasti osoby oprávnenej konať v mene kontrolovaného subjektu. Realizácia takejto požiadavky by mohla viesť k zmareniu úradnej kontroly. Preto sa úradné kontroly vykonávajú bez predchádzajúceho ohlásenia, aby sa nezmaril ich účel.“
+  >
+  > „K sťažnostnému bodu o porušení procesných postupov pri získavaní dôkazov -fotodokumentácie počas úradnej kontroly kasačný súd uvádza, že inšpektori mali v zmysle … právo a nie povinnosť vyhotoviť fotodokumentáciu a samostatne rozhodujú o jej obsahu.“
+  *Poznámka:* Rozhodnutie odkazuje na oprávnenie vyhotoviť fotodokumentáciu podľa § 20 ods. 8 písm. b) v znení účinnom v čase kontroly.
+- *NS SR* [4Sžnz/5/2015](https://obcan.justice.sk/content/public/item/39e518f9-5a56-47d0-ab06-c9707bce699b) — 2. 2. 2016, rozhodnutie · [karta rozhodnutia](judikatura/NS-SR-4Sžnz-5-2015.md)
+  > „Námietky podľa § 20 ods. 11 o potravinách neboli navrhovateľom podané, preto možno konštatovať, že navrhovateľ nevyužil zákonné inštitúty, ktoré mal k dispozícii v zákone o potravinách, a ako už bolo najvyšším súdom zmienené vyššie, nevyčerpanie zákonných prostriedkov ochrany je na ťarchu navrhovateľa. Každý je strážcom svojich práv (iura vigilantibus, non dormientibus prosunt).“
+  *Poznámka:* Ide o námietky proti opatreniam uloženým na mieste (§ 20 ods. 9 a 11); rozhodnutie bolo vydané v konaní o ochrane pred nezákonným zásahom podľa Občianskeho súdneho poriadku.
+
 ### § 20a
 
 **Znenie predpisu:**
@@ -259,6 +270,18 @@ Sústava je dvojkoľajová: veterinárna a potravinová línia (rezort pôdohosp
 Odsek 2 umožňuje obom ministerstvám poveriť kontrolné orgány osobitnými úlohami súvisiacimi s úradnou kontrolou potravín podľa čl. 28 a 29 nariadenia (EÚ) 2017/625. Ide o delegovanie niektorých úloh na subjekty mimo štátnej správy; ministerstvo o poverení informuje Európsku komisiu. Príkladom takéhoto poverenia v rámci zákona je kontrola dodržiavania špecifikácie výrobkov s označením pôvodu podľa § 9a ods. 7 a § 22 ods. 4.
 
 Príklad: Prevádzkovateľ reštaurácie žiada o registráciu prevádzkarne orgán verejného zdravotníctva (§ 21 ods. 1 písm. b)), kým prevádzkovateľ mäsiarstva sa obracia na regionálnu veterinárnu a potravinovú správu (§ 21 ods. 1 písm. d)).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/14/2023](https://obcan.justice.sk/content/public/item/035f5fc5-32d1-4d85-9fd1-aee377f62911) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-14-2023.md)
+  > „kasačný súd uvádza, že rozhodnutie žalovaného zo 14. 09. 2021 je podpísané regionálnym hygienikom ako vedúcim štátneho orgánu vykonávajúceho pôsobnosť vo veciach úradnej kontroly potravín“
+  >
+  > „V záhlaví uvedené označenie „Regionálny úrad verejného zdravotníctva“ nemôže v žiadnom prípade zakladať nulitu, ničotnosť predmetného rozhodnutia zo 14. 09. 2021.“
+- *NS SR* [5Asan/2/2016](https://obcan.justice.sk/content/public/item/987603da-c2e3-4914-8ca2-b8e9d9ba4d84) — 26. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Asan-2-2016.md)
+  > „Nariadenie 882/2004 prenecháva národným vládam úpravu orgánov a ich kompetenciu, pri úradných kontrolách.“
+  >
+  > „Orgány, ktoré sú kompetentné vykonávať úradnú kontrolu potravín sú Štátna veterinárna a potravinová správa Slovenskej republiky a jednotlivé regionálne veterinárne a potravinové správy. Úradná kontrola je vykonávaná prostredníctvom zamestnancov - kontrolórov - inšpektorov. Zákon č. 39/2007 Z.z. v § 6 ods. 3 písm. a/, v zákone č. 152/1995 Z.z. v § 18 ods. 1, 2, § 21 ods. 1 písm. d/, § 23 upravuje, že kontrolu potravín sú kompetentní vykonávať regionálna a veterinárna a potravinová správa, za ktorú konajú jej jednotliví zamestnanci - inšpektori.“
+  *Poznámka:* Nariadenie (ES) č. 882/2004 bolo zrušené a nahradené nariadením (EÚ) 2017/625. Na tento výklad nadviazal NSS SR v rozsudkoch 3Stk/4/2021 a 1Asan/18/2020.
 
 ### § 22
 
@@ -743,6 +766,24 @@ Určenie výšky a lehoty (ods. 9 a 10). Orgán prihliada na závažnosť, trvan
 Ďalšie pravidlá (ods. 11 až 15). Pokuty sú príjmom štátneho rozpočtu, na konanie sa vzťahuje správny poriadok. Pokutu možno uložiť popri opatreniach podľa § 19; ak prevádzkovateľ do jedného roka od uloženia opatrenia poruší to isté ustanovenie alebo opatrenie nesplní, pokutu uložiť musí. Odsek 15 vyjadruje zákaz dvojitého postihu: ak bol prevádzkovateľ za rovnaké konanie postihnutý podľa iného predpisu, pokutu podľa tohto zákona mu uložiť nemožno.
 
 Príklad: Predajňa predáva mäsové výrobky po dátume spotreby. Orgán jej uloží pokutu podľa odseku 4 písm. i) v rozpätí 1 000 až 500 000 eur. Ak sa to isté zopakuje do roka od právoplatnosti rozhodnutia, horná hranica stúpa na 1 000 000 eur (ods. 7).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/21/2018](https://obcan.justice.sk/content/public/item/ed9fe534-1576-4797-bba7-35b21e71ace1) — 5. 12. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-21-2018.md)
+  > „Pre naplnenie ustanovení § 28 ods. 4 písm. i/ zákona 152/1995 Z.z. v znení účinnom v čase vykonania kontroly, naplnením skutkovej podstaty správneho deliktu bola skutočnosť, že podnikateľ umiestnil na trh potraviny po dátume spotreby alebo po uplynutí dátumu minimálnej trvanlivosti, a to bez ohľadu na rozsah doby umiestnenia takýchto potravín v prevádzkarni podnikateľa. Doba trvania protiprávneho konania je jedným z kritérií, na ktoré správny orgán prihliada pri určení výšky pokuty“
+  >
+  > „Kasačný súd zdôrazňuje, že povinnosť posudzovať výšku uloženej pokuty podľa ustanovenia § 3 ods. 5 zákona o správnom konaní vo väzbe na ustanovenie … bolo povinnosťou žalovaného, bez ohľadu na odvolaciu námietku žalobcu v správnom konaní, z úradnej povinnosti a tento aspekt pri ukladaní pokút vyhodnocovať … Je povinnosťou týchto správnych orgánov z úradnej povinnosti, teda bez ohľadu na konkrétnu odvolaciu námietku účastníka správneho konania pri ukladaní pokút, aj skutočnosť ukladania pokút, v iných, obdobných prípadoch skutkových a právnych, zohľadňovať a zohľadniť pri ukladaní výšky pokuty.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 28 (skutková podstata v ods. 4 písm. i/, kritériá výšky pokuty v ods. 9, odkaz na správny poriadok v ods. 12); členenie a sadzby pokút sa neskoršími novelami zmenili.
+- *NS SR* [7Asan/4/2018](https://obcan.justice.sk/content/public/item/59187358-7166-4c13-9d11-881553c7fd72) — 25. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Asan-4-2018.md)
+  > „Riadne zdôvodnenie ukladanej sankcie v prípade správneho trestania je základným predpokladom pre preskúmateľnosť úvahy, ktorou bol správny orgán pri svojom rozhodovaní vedený. Zohľadnenie všetkých hľadísk, ktoré je možné v konkrétnej veci považovať za relevantné, potom určuje mieru zákonnosti stanoveného postihu. Správny orgán je povinný pri ukladaní sankcie presne, jasne, zrozumiteľne a presvedčivo odôvodniť, k akým skutočnostiam pri stanovení výšky sankcie prihliadol. Výška uloženej pokuty teda musí byť v každom rozhodnutí dostatočne odôvodnená a musí byť odrazom konkrétnych okolností individuálneho prípadu.“
+  >
+  > „Tieto hľadiská je potrebné zohľadňovať a posudzovať vždy vzhľadom na konkrétne okolnosti daného prípadu.“
+  *Poznámka:* Rozhodnutie odkazuje na kritériá výšky pokuty v § 28 ods. 7 v znení účinnom v čase rozhodovania; členenie odsekov § 28 sa neskoršími novelami menilo.
+- *NS SR* [1Asan/22/2018](https://obcan.justice.sk/content/public/item/fc93b518-a321-4bd0-b721-a7565bbb0f6f) — 26. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-22-2018.md)
+  > „Hodnota tovarov, ktoré boli takto umiestňované na trh, jednak vzhľadom na zákonom stanovené kritériá v ust. … , ale aj samotnú povahu zistených porušení zákona a ich možných dopadov na strane spotrebiteľov nemožno považovať za smerodajnú, resp. relevantnú pri ukladaní sankcie, či uplatňovaní princípu striktnej individualizácie sankcie.“
+  >
+  > „Rovnako v zmysle § 28 ods. 4 písm. i) (na účely určenia výšky pokuty) nie je relevantné ani to, či išlo o umiestňovanie na trh potravín po uplynutí dátumu spotreby alebo dátumu minimálnej trvanlivosti.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 28 ods. 4 písm. i) pred novelou zákonom č. 211/2022 Z. z., ktorá zmenila členenie a sadzby pokút.
 
 ### § 29
 

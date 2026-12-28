@@ -72,6 +72,11 @@ Odsek 3 vylučuje odkladný účinok odvolania proti rozhodnutiu o uložených o
 
 Príklad: Orgán rozhodnutím nariadi stiahnutie šarže výrobku z trhu. Prevádzkovateľ podá odvolanie, výrobok však musí stiahnuť ihneď, nečakajúc na rozhodnutie odvolacieho orgánu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/14/2023](https://obcan.justice.sk/content/public/item/035f5fc5-32d1-4d85-9fd1-aee377f62911) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-14-2023.md)
+  > „Regionálny úrad verejného zdravotníctva má právnu povinnosť pri jednotlivých konaniach, ktoré pred ním prebiehajú, rešpektovať základné pravidlá správneho konania, a to obligatórne. Uvedené vyplýva z toho, že pri rozhodovaní o právach, právom chránených záujmoch a právnych povinnostiach má regionálny úrad verejného zdravotníctva postavenie správneho orgánu.“
+
 ### § 31a
 
 **Znenie predpisu:**
@@ -119,6 +124,12 @@ Ustanovenie § 31ab je prechodným ustanovením k zmene zákona účinnej od 1. 
 Zákonodarca tu zvolil riešenie okamžitej aplikácie nového práva na prebiehajúce konania (na rozdiel napr. od § 31ad ods. 3 alebo § 31af, ktoré zachovávajú staré právo). Takéto riešenie je prípustné najmä pri procesných pravidlách; pri hmotnoprávnych otázkach, najmä pri sankciách, treba aj pri tejto formulácii rešpektovať zásadu, že na páchateľa sa nemôže uplatniť prísnejšia úprava, než aká platila v čase spáchania deliktu.
 
 Vzhľadom na časový odstup je ustanovenie fakticky vyčerpané.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/262/2015](https://obcan.justice.sk/content/public/item/a8e4bb22-d16a-49d3-ad4a-a93d09058823) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-262-2015.md)
+  > „Vychádzajúc z ustanovenia … , zo zásad správneho trestania, bolo potrebné, aby správne orgány, pri určovaní výšky pokuty aplikovali právnu úpravu účinnú od 01.04.2014, ktorá je v konečnom dôsledku pre žalobcu priaznivejšia, keď pre aplikáciu § 28 ods. 7 zákonodarca vyžaduje „opakované" (do 31.03.2014 „opätovné") porušenie povinnosti. Opakované porušenie povinností znamená porušenie aspoň dvoch povinností, ktoré nastane po dni právoplatnosti rozhodnutia o uložení pokuty.“
+  *Poznámka:* Ustanovenie § 28 ods. 7 o opakovanom porušení povinností bolo neskôr zmenené (zákon č. 211/2022 Z. z.).
 
 ### § 31ac — Prechodné ustanovenie k úprave účinnej od 1. júla 2014
 
@@ -215,6 +226,11 @@ Odsek 1 určuje, že konania o uložení pokuty podľa § 28 a § 29, ktoré sa 
 Odsek 2 má aktuálny praktický význam: výnosy vydané podľa § 3 zákona účinného do 30. júna 2022 ostávajú platné a účinné do 31. decembra 2026. Výnosy boli teda vydané na základe skoršieho znenia splnomocňovacieho ustanovenia, ktoré umožňovalo túto formu predpisu, a ich platnosť je časovo obmedzená. Ku dňu, ku ktorému sa vzťahuje komentované znenie, sú tieto výnosy ešte účinné, ich účinnosť však uplynutím 31. decembra 2026 zanikne. Ak by do tohto dňa neboli nahradené novými všeobecne záväznými právnymi predpismi podľa § 3, vznikla by v príslušných oblastiach medzera vo vnútroštátnej úprave, ktorú by vypĺňali len priamo uplatniteľné predpisy Európskej únie.
 
 Prevádzkovatelia by preto mali sledovať, či a akým predpisom budú požiadavky z doterajších výnosov nahradené, a prispôsobiť tomu vlastnú kontrolu podľa § 4 ods. 2 písm. a).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Asan/18/2020](https://obcan.justice.sk/content/public/item/94601523-425f-4bd7-bbb1-d4aa8fb2ba6f) — 31. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-18-2020.md)
+  > „Kasačný súd poukazuje na to, že vo vyššie uvedenom uznesení Ústavného súdu SR, ale i v skoršej rozhodovacej činnosti kasačného súdu (napr. sp.zn. 4Asan/2/2019 zo dňa 5. novembra 2019) bola formulovaná požiadavka pristupovať k výkladu a aplikácii zásad ukladania trestov, v kontexte plnej jurisdikcie správnych súdov rozhodujúcich o správnych žalobách vo veciach správneho trestania, v rámci ktorej správny súd prihliada na zmenu v právnej úprave sankcie, a to aj v prípade, že táto zmena nastala hoci až po právoplatnosti rozhodnutí správnych orgánov vo veci samej.“
 
 ### § 31aj — Prechodné ustanovenie k úprave účinnej dňom vyhlásenia
 

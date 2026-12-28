@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie zákona účinné od **1. 12. 2026** (verzia Slov-Lexu 20261201, posledná zmena zákonom č. 241/2026 Z. z.), overené k 19. 12. 2026. Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/1995/152/20261201.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1995/152/ZZ_1995_152_20261201.pdf)) bez ručných úprav. Výklad vznikol bez využitia komerčných právnych databáz; **judikatúra nie je súčasťou tejto verzie**. K dátumu overenia Slov-Lex neevidoval žiadne budúce znenie zákona.
+Komentár vykladá znenie zákona účinné od **1. 12. 2026** (verzia Slov-Lexu 20261201, posledná zmena zákonom č. 241/2026 Z. z.), overené k 19. 12. 2026. Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/1995/152/20261201.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1995/152/ZZ_1995_152_20261201.pdf)) bez ručných úprav. Výklad vznikol bez využitia komerčných právnych databáz; **výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)**. K dátumu overenia Slov-Lex neevidoval žiadne budúce znenie zákona.
 
 ## Základné údaje
 
