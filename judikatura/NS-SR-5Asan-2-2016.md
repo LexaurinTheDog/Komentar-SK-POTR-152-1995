@@ -6,7 +6,7 @@
 | Spisová značka | 5Asan/2/2016 |
 | ECLI | ECLI:SK:NSSR:2018:1015200780.1 |
 | Dátum rozhodnutia | 26. 4. 2018 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/987603da-c2e3-4914-8ca2-b8e9d9ba4d84) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/1995/152/20170101.html#paragraf-21) |
 
