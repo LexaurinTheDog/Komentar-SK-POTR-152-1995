@@ -9,7 +9,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 10 rozhodnutí,
 | NS SR | [1Asan/22/2018](NS-SR-1Asan-22-2018.md) | 26. 5. 2020 | rozsudok | § 28 | [NS-SR-1Asan-22-2018.md](NS-SR-1Asan-22-2018.md) |
 | NS SR | [1Asan/32/2018](NS-SR-1Asan-32-2018.md) | 30. 6. 2020 | rozsudok | § 20 | [NS-SR-1Asan-32-2018.md](NS-SR-1Asan-32-2018.md) |
 | NS SR | [4Sžnz/5/2015](NS-SR-4Sžnz-5-2015.md) | 2. 2. 2016 | rozhodnutie | § 20 | [NS-SR-4Sžnz-5-2015.md](NS-SR-4Sžnz-5-2015.md) |
-| NS SR | [5Asan/2/2016](NS-SR-5Asan-2-2016.md) | 26. 4. 2018 | rozsudok | § 21 | [NS-SR-5Asan-2-2016.md](NS-SR-5Asan-2-2016.md) |
+| NS SR | [5Asan/2/2016](NS-SR-5Asan-2-2016.md) | 26. 4. 2018 | uznesenie | § 21 | [NS-SR-5Asan-2-2016.md](NS-SR-5Asan-2-2016.md) |
 | NS SR | [6Asan/21/2018](NS-SR-6Asan-21-2018.md) | 5. 12. 2019 | rozsudok | § 28 | [NS-SR-6Asan-21-2018.md](NS-SR-6Asan-21-2018.md) |
 | NS SR | [7Asan/4/2018](NS-SR-7Asan-4-2018.md) | 25. 9. 2019 | rozsudok | § 28 | [NS-SR-7Asan-4-2018.md](NS-SR-7Asan-4-2018.md) |
 | NS SR | [7Sžo/262/2015](NS-SR-7Sžo-262-2015.md) | 27. 9. 2017 | rozsudok | § 31ab | [NS-SR-7Sžo-262-2015.md](NS-SR-7Sžo-262-2015.md) |

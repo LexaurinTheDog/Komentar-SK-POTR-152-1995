@@ -277,7 +277,7 @@ Príklad: Prevádzkovateľ reštaurácie žiada o registráciu prevádzkarne org
   > „kasačný súd uvádza, že rozhodnutie žalovaného zo 14. 09. 2021 je podpísané regionálnym hygienikom ako vedúcim štátneho orgánu vykonávajúceho pôsobnosť vo veciach úradnej kontroly potravín“
   >
   > „V záhlaví uvedené označenie „Regionálny úrad verejného zdravotníctva“ nemôže v žiadnom prípade zakladať nulitu, ničotnosť predmetného rozhodnutia zo 14. 09. 2021.“
-- *NS SR* [5Asan/2/2016](https://obcan.justice.sk/content/public/item/987603da-c2e3-4914-8ca2-b8e9d9ba4d84) — 26. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Asan-2-2016.md)
+- *NS SR* [5Asan/2/2016](https://obcan.justice.sk/content/public/item/987603da-c2e3-4914-8ca2-b8e9d9ba4d84) — 26. 4. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Asan-2-2016.md)
   > „Nariadenie 882/2004 prenecháva národným vládam úpravu orgánov a ich kompetenciu, pri úradných kontrolách.“
   >
   > „Orgány, ktoré sú kompetentné vykonávať úradnú kontrolu potravín sú Štátna veterinárna a potravinová správa Slovenskej republiky a jednotlivé regionálne veterinárne a potravinové správy. Úradná kontrola je vykonávaná prostredníctvom zamestnancov - kontrolórov - inšpektorov. Zákon č. 39/2007 Z.z. v § 6 ods. 3 písm. a/, v zákone č. 152/1995 Z.z. v § 18 ods. 1, 2, § 21 ods. 1 písm. d/, § 23 upravuje, že kontrolu potravín sú kompetentní vykonávať regionálna a veterinárna a potravinová správa, za ktorú konajú jej jednotliví zamestnanci - inšpektori.“
